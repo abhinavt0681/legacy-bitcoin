@@ -17,3 +17,5 @@ I'll write a small guide on compiling it on debian squeeze as well, but for now,
 If you're not interested though, you can just download the binary and run it on the ubuntu 10.04.
 
 Looking forward to your contributions.
+
+It has continues with the same license attached to the original release, the same rules apply.
